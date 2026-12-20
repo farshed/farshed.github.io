@@ -17,6 +17,11 @@ const projects: LabProject[] = [
     description: 'ETF replicator for PSX investors.'
   },
   {
+    title: 'Reamio',
+    url: 'https://github.com/farshed/reamio',
+    description: 'Debloated and improved Stremio desktop shell.'
+  },
+  {
     title: 'Glock',
     url: 'https://github.com/farshed/glock',
     description: 'GitHub LOC counter for Chrome.'
